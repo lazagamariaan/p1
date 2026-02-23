@@ -1,0 +1,29 @@
+.parent{
+border: 1px solid orange;
+background-color: orange;
+color: black;
+display: flex;
+padding-left: 30px;
+padding-right: 30px;
+gap:30px;
+
+}
+
+.child{
+ font-family: "Courgette", cursive;
+
+}
+.child2{
+margin-left: auto;
+display: flex;
+gap: 40px;
+align-items: center;
+}
+
+ul li{
+list-style: none;
+font-size: 18px;
+text-decoration: none;
+color: orange;
+
+}
